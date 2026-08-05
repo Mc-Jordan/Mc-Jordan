@@ -65,9 +65,9 @@ More REST API projects: [Blog API](https://github.com/Mc-Jordan/kfokam48-Blog) �
 
 ## Get in touch
 
-- 💼 LinkedIn: <!-- TODO: replace with your LinkedIn URL -->
-- 🌍 Portfolio: <!-- TODO: replace with your portfolio URL -->
-- 📍 Yaoundé, Cameroon — available for remote work
+- **LinkedIn** — [linkedin.com/in/jordan-nandjo](https://www.linkedin.com/in/jordan-nandjo)
+- **Email** — [jordannandjo11@gmail.com](mailto:jordannandjo11@gmail.com)
+- **Location** — Yaoundé, Cameroon, available for remote work
 
 ---
 
