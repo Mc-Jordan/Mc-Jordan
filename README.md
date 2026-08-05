@@ -13,9 +13,9 @@ Open to remote and on-site opportunities — backend engineering, fullstack deve
 
 | Area | Details |
 | --- | --- |
-| **Backend** | Java 21, Spring Boot 3, Spring Security, Spring Data JPA, Hibernate, REST API design, microservices, event-driven architecture with Apache Kafka, JWT authentication, PostgreSQL |
+| **Backend** | Java 21, Spring Boot 3, Spring Security, Spring Data JPA, Hibernate, REST API design, microservices, event-driven architecture with Apache Kafka and RocketMQ, JWT authentication, PostgreSQL |
 | **Frontend** | Angular 17, Next.js, React, TypeScript, Tailwind CSS |
-| **DevOps** | Docker, Docker Compose, Kubernetes, Terraform, Azure DevOps, GitHub Actions, CI/CD pipelines, Infrastructure as Code |
+| **DevOps** | Docker, Docker Compose, Kubernetes, Terraform, GitLab CI, Azure DevOps, GitHub Actions, SonarQube, Nexus, CI/CD pipelines, Infrastructure as Code |
 | **Databases** | PostgreSQL, MySQL, SQL, database design and migrations |
 | **Practices** | Clean architecture, layered design (controller / service / repository), DTO mapping, OpenAPI & Swagger documentation, unit testing |
 
@@ -39,7 +39,9 @@ Open to remote and on-site opportunities — backend engineering, fullstack deve
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
@@ -49,7 +51,7 @@ Open to remote and on-site opportunities — backend engineering, fullstack deve
 | Project | What it is | My role | Stack |
 | --- | --- | --- | --- |
 | [**KANU**](https://think-tank-kanu.com) | Pan-African think tank platform connecting researchers and institutions around discovery, debate, collaboration and open knowledge | Proposed the architecture, Java development and DevOps | Java · Spring Boot · Microservices · Apache Kafka · Docker |
-| [**SARA by Afriland First Bank**](https://play.google.com/store/apps/details?id=com.sara.customer) | Mobile banking platform of Afriland First Bank Cameroon, on the App Store and Play Store | DevOps engineer | CI/CD · DevOps |
+| [**SARA by Afriland First Bank**](https://play.google.com/store/apps/details?id=com.sara.customer) | Mobile banking platform of Afriland First Bank Cameroon, on the App Store and Play Store | DevOps engineer | GitLab CI · Docker · RocketMQ · Nexus · SonarQube |
 
 ## Open-source projects
 
@@ -81,4 +83,4 @@ More REST API projects: [Blog API](https://github.com/Mc-Jordan/kfokam48-Blog) �
 
 ---
 
-<sub>Keywords: Fullstack Java Developer · Spring Boot Developer · DevOps Engineer · Microservices · Event-Driven Architecture · Apache Kafka · Angular Developer · Next.js Developer · REST API · Docker · Kubernetes · Terraform · CI/CD · PostgreSQL · Yaoundé · Cameroon · Remote</sub>
+<sub>Keywords: Fullstack Java Developer · Spring Boot Developer · DevOps Engineer · Microservices · Event-Driven Architecture · Apache Kafka · RocketMQ · GitLab CI · SonarQube · Angular Developer · Next.js Developer · REST API · Docker · Kubernetes · Terraform · CI/CD · PostgreSQL · Yaoundé · Cameroon · Remote</sub>
