@@ -3,6 +3,8 @@
 **Fullstack Java Developer and DevOps Engineer based in Yaoundé, Cameroon.**
 I build production-grade web platforms with **Java / Spring Boot** on the backend and **Angular** or **Next.js** on the frontend, then ship them with **Docker**, **Terraform** and **CI/CD pipelines**.
 
+Currently at the **PKFokam Research Center**, where I build and operate **KANU**, a pan-African research platform whose architecture I proposed — **microservices communicating through Kafka events** rather than direct calls. I also work as DevOps engineer on **SARA**, the mobile banking platform of Afriland First Bank.
+
 Open to remote and on-site opportunities — backend engineering, fullstack development, platform and DevOps roles.
 
 ---
@@ -11,8 +13,8 @@ Open to remote and on-site opportunities — backend engineering, fullstack deve
 
 | Area | Details |
 | --- | --- |
-| **Backend** | Java 21, Spring Boot 3, Spring Security, Spring Data JPA, Hibernate, REST API design, JWT authentication, PostgreSQL |
-| **Frontend** | Angular 17, Next.js 14, React, TypeScript, Tailwind CSS |
+| **Backend** | Java 21, Spring Boot 3, Spring Security, Spring Data JPA, Hibernate, REST API design, microservices, event-driven architecture with Apache Kafka, JWT authentication, PostgreSQL |
+| **Frontend** | Angular 17, Next.js, React, TypeScript, Tailwind CSS |
 | **DevOps** | Docker, Docker Compose, Kubernetes, Terraform, Azure DevOps, GitHub Actions, CI/CD pipelines, Infrastructure as Code |
 | **Databases** | PostgreSQL, MySQL, SQL, database design and migrations |
 | **Practices** | Clean architecture, layered design (controller / service / repository), DTO mapping, OpenAPI & Swagger documentation, unit testing |
@@ -24,6 +26,7 @@ Open to remote and on-site opportunities — backend engineering, fullstack deve
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
@@ -41,7 +44,14 @@ Open to remote and on-site opportunities — backend engineering, fullstack deve
 
 ---
 
-## Featured projects
+## In production
+
+| Project | What it is | My role | Stack |
+| --- | --- | --- | --- |
+| [**KANU**](https://think-tank-kanu.com) | Pan-African think tank platform connecting researchers and institutions around discovery, debate, collaboration and open knowledge | Proposed the architecture, Java development and DevOps | Java · Spring Boot · Microservices · Apache Kafka · Docker |
+| [**SARA by Afriland First Bank**](https://play.google.com/store/apps/details?id=com.sara.customer) | Mobile banking platform of Afriland First Bank Cameroon, on the App Store and Play Store | DevOps engineer | CI/CD · DevOps |
+
+## Open-source projects
 
 | Project | Description | Stack |
 | --- | --- | --- |
@@ -71,4 +81,4 @@ More REST API projects: [Blog API](https://github.com/Mc-Jordan/kfokam48-Blog) �
 
 ---
 
-<sub>Keywords: Fullstack Java Developer · Spring Boot Developer · DevOps Engineer · Angular Developer · Next.js Developer · REST API · Microservices · Docker · Kubernetes · Terraform · CI/CD · PostgreSQL · Yaoundé · Cameroon · Remote</sub>
+<sub>Keywords: Fullstack Java Developer · Spring Boot Developer · DevOps Engineer · Microservices · Event-Driven Architecture · Apache Kafka · Angular Developer · Next.js Developer · REST API · Docker · Kubernetes · Terraform · CI/CD · PostgreSQL · Yaoundé · Cameroon · Remote</sub>
